@@ -52,7 +52,7 @@ require 'includes/header.php';
             <p>
 
                 AcaConnect is a cloud-based School Management Platform developed and
-                operated by <strong>Karvesh Ghunsam</strong>, Mauritius.
+                operated by <strong>AcaSoft Systems Ltd</strong>, Mauritius.
 
                 The platform is designed to assist schools in managing academic,
                 administrative and communication activities through secure online
@@ -243,7 +243,7 @@ require 'includes/header.php';
 
                 The AcaConnect software, website, mobile applications, branding,
                 logos, graphics and source code remain the intellectual property
-                of Karvesh Ghunsam unless otherwise stated.
+                of AcaSoft Systems Ltd unless otherwise stated.
 
                 Participating schools retain ownership of the data that they create
                 and manage within the platform.
@@ -349,7 +349,7 @@ require 'includes/header.php';
 
             <p>
                 To the maximum extent permitted by applicable law, AcaConnect and
-                Karvesh Ghunsam shall not be liable for any indirect, incidental,
+                AcaSoft Systems Ltd shall not be liable for any indirect, incidental,
                 special, consequential or punitive loss or damage arising from the
                 use of, or inability to use, the platform.
                 This includes, but is not limited to:
@@ -394,7 +394,7 @@ require 'includes/header.php';
             </p>
 
             <p>
-                In no event shall the total liability of AcaConnect or Karvesh Ghunsam,
+                In no event shall the total liability of AcaConnect or AcaSoft Systems Ltd,
                 whether arising in contract, tort (including negligence) or otherwise,
                 exceed the total subscription fees paid by the school during the
                 twelve (12) months immediately preceding the event giving rise to the claim.
@@ -505,7 +505,7 @@ require 'includes/header.php';
 
                         <th>Owner</th>
 
-                        <td>Karvesh Ghunsam</td>
+                        <td>AcaSoft Systems Ltd</td>
 
                     </tr>
 

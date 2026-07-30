@@ -34,7 +34,7 @@ require 'includes/header.php';
                 Welcome to AcaConnect.
 
                 AcaConnect is a cloud-based School Management Platform operated by
-                <strong>Karvesh Ghunsam</strong>, Mauritius.
+                <strong>AcaSoft Systems Ltd</strong>, Mauritius.
 
                 This Privacy Policy explains how information is collected, used,
                 stored and protected when schools, administrators, teachers,
@@ -367,7 +367,7 @@ require 'includes/header.php';
 
                         <th>Owner</th>
 
-                        <td>Karvesh Ghunsam</td>
+                        <td>AcaSoft Systems Ltd</td>
 
                     </tr>
 
