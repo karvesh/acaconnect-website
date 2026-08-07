@@ -54,12 +54,16 @@ require 'includes/header.php';
                 AcaConnect is a cloud-based School Management Platform developed and
                 operated by <strong>AcaSoft Systems Ltd</strong>, Mauritius.
 
-                The platform is designed to assist schools in managing academic,
-                administrative and communication activities through secure online
-                services.
+            <p>
+                AcaSoft Systems Ltd is registered with the Mauritius Data Protection Office and maintains appropriate technical and organisational measures to assist participating schools in complying with applicable data protection legislation.
+            </p>
 
-                AcaConnect includes services for school administrators, teachers,
-                parents and students.
+            The platform is designed to assist schools in managing academic,
+            administrative and communication activities through secure online
+            services.
+
+            AcaConnect includes services for school administrators, teachers,
+            parents and students.
 
             </p>
 
@@ -547,6 +551,10 @@ require 'includes/header.php';
 
                         <td>Mauritius</td>
 
+                    </tr>
+                    <tr>
+                        <th>Data Protection Registration</th>
+                        <td>Registered with the Mauritius Data Protection Office (Registration No. XXXXX)</td>
                     </tr>
 
                 </tbody>
