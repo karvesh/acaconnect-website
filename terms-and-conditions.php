@@ -554,7 +554,7 @@ require 'includes/header.php';
                     </tr>
                     <tr>
                         <th>Data Protection Registration</th>
-                        <td>Registered with the Mauritius Data Protection Office (Registration No. XXXXX)</td>
+                        <td>Registered with the Mauritius Data Protection Office (Registration No. P2074)</td>
                     </tr>
 
                 </tbody>
