@@ -100,26 +100,35 @@ require 'includes/header.php';
 
                     <ul>
 
-                        <li>
-                            <i class="bi bi-check-circle-fill text-primary me-2"></i>
-                            Student & Parent Dossiers
-                        </li>
+                        <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Student & Parent Dossiers</li>
+                        
+                        <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Flexible Academic Year Setup</li>
 
                         <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Staff Management</li>
-
+                        
+                        <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Teacher Group Lists & Pools</li>
+                        
                         <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Attendance & Statistics</li>
 
                         <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Academic Years & Classes</li>
 
-                        <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Exam Timetables</li>
+                        <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Smart Exam Timetabling</li>
+                        
+                        <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Weekly Teacher Planner</li>
+                        
+                        <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Student Voting</li>
 
                         <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Teacher Timetables</li>
 
                         <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Library Module</li>
 
                         <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Payroll Uploads</li>
+                        
+                        <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Custom Report Sheet Templates</li>
+                        
+                        
 
-                        <li><i class="bi bi-check-circle-fill text-primary me-2"></i>SMS & Push Notifications</li>
+                        <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Instant SMS, Email & Push Notifications</li>
 
                         <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Correspondence Tracking</li>
 
@@ -155,7 +164,7 @@ require 'includes/header.php';
 
                         <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Daily Attendance</li>
 
-                        <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Homework Distribution</li>
+                        <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Student Location – “Find Me”</li>
 
                         <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Weekly Planning</li>
 
@@ -202,8 +211,6 @@ require 'includes/header.php';
                         <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Attendance Statistics</li>
 
                         <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Academic Results</li>
-
-                        <li><i class="bi bi-check-circle-fill text-primary me-2"></i>View Homework</li>
 
                         <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Receive Notices</li>
 
